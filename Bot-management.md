@@ -20,3 +20,13 @@ py-cord works with so-called [cogs](https://docs.pycord.dev/en/master/ext/comman
 ### utils
 
 These are the helper functions for the more complicated features. This will be things like the system that selects a task for a user, or the system that applies modifiers. The architectural idea is that both Cogs and Database import from the utils, where utils doesn't import from either of them. This is also the place the scheduler is configured, for example
+
+### main bot
+
+This is the file that binds it all together. This file sets all main variables (like derelict time) to their required setting sets up logging, and instantiates the bot. To keep Ming, Py-chord and python itself happy, the imports to this file are a mess. Two variables are read from the environment, the discord login token for the bot and the link (which can include a token) to the MongoDB client. 
+The one thing of note for running the bot yourself, is that there are two lines of code that are commented out in main file:
+```
+# from dotenv import load_dotenv
+# load_dotenv()
+```
+If you want to run the bot on your system, depending on how it handles environment variables, you might want to uncomment those to properly load them in.
