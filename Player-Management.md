@@ -9,6 +9,8 @@ To update the reference counter in case people join when the bot is offline, the
 
 The commands in this cog are the following:
 
+---
+
 ### /register
 
 This commands registers the user, if this was not done already.
