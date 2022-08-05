@@ -29,4 +29,23 @@ Example:
 ### /welcomesettings
 This command is similar to `/serversettings`, but instead manages the settings of the welcome message. The settings that can be set are the following:
 
-`welcome_message`:  
+`welcome_message` contains the header of the welcome message. This defaults to "Welcome to {server.name}".
+
+`welcome_channel` contains the channel ID it should send the welcome message in. This defaults to the system channel (the channel discord also sends the welcome messages in)
+
+`rules_link` contains the clickable link to the channel that contains the rules of this server, such that the bot can create a link to it for the button. This defaults to the link to the rules channel of Lucifer's Lockup Lobby.
+
+`rules_message` contains the text to display on the button that links to the rules channel.
+
+`roles_link` contains the clickable link to the channel that contains the roles of this server, such that the bot can create a link to it for the button. This defaults to the link to the roles channel of Lucifer's Lockup Lobby.
+
+`roles_message` contains the text to display on the button that links to the roles channel.
+
+`guide_link` contains the clickable link to the channel that contains the guide of this server, such that the bot can create a link to it for the button. This defaults to the link to the guide channel of Lucifer's Lockup Lobby. 
+
+`guide_message` contains the text to display on the button that links to the guide channel.
+
+For the channels and buttons, it is of course possible to change their meaning completely. In effect, the bot offers you three buttons, and you are allowed to do whatever you want with them, the names are just suggestions.
+
+ 
+
