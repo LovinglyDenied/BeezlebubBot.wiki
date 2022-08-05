@@ -17,11 +17,11 @@ The database used is a MongoDB database, as interacted with with the [Ming](http
 
 py-cord works with so-called [cogs](https://docs.pycord.dev/en/master/ext/commands/cogs.html), these are the classes that add commands and listeners (things that get executed when something happens) to the bot, all of them get loaded into the bot in `main.py`, and can be loaded, unloaded, and reloaded with the /cog command, only available to administrators on the development servers. Each cog corresponds to a single functionality of the bot. Every following wikipage talks about one cog, as it interfaces with all the other systems. The basic architectural idea is that cogs are the only parts that should import from discord  (with the exception of classes imported for typehints). All discord-API-related features should be handled here.
 
-### utils
+### Utils
 
 These are the helper functions for the more complicated features. This will be things like the system that selects a task for a user, or the system that applies modifiers. The architectural idea is that both Cogs and Database import from the utils, where utils doesn't import from either of them. This is also the place the scheduler is configured, for example
 
-### main bot
+### Main Bot
 
 This is the file that binds it all together. This file sets all main variables (like derelict time) to their required setting sets up logging, and instantiates the bot. To keep Ming, Py-chord and python itself happy, the imports to this file are a mess. Two variables are read from the environment, the discord login token for the bot and the link (which can include a token) to the MongoDB client. 
 The one thing of note for running the bot yourself, is that there are two lines of code that are commented out in main file:
