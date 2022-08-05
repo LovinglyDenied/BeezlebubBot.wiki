@@ -1,4 +1,4 @@
-The bot management cog is a special case, it is the only cog not listed as an extension internally, and with good reason. This is the cog that allows for management of all the other cogs It contains one command, `/cog`, that allows for this functionality, and one listener, which sets the bots status to "watching over you".
+The bot management cog is a special case, it is the only cog not listed as an extension internally, with good reason. This is the cog that allows for management of all the other cogs It contains one command, `/cog`, that allows for this functionality, and one listener, which sets the bots status to "watching over you".
 
 ### /cog
 the /cog command has thee subcomands: `load` `unload` and `reload` and takes one argument, which is the extension you want to perform the action on, or `all`, which does the action for all extensions.
