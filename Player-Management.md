@@ -11,5 +11,6 @@ The commands in this cog are the following:
 
 This commands registers the user, if this was not done already.
 
-The bot 
+The bot will respond to this command with an ephemeral message that is either a confirmation, in case the user was not registered jet, or a notion that the player was already registered.
 
+Examples:
