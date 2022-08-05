@@ -13,7 +13,7 @@ Example:
 
 ### /serversettings
 
-This command allows you to set the general settings for your server, which takes the setting you want to set, and the value you want to set it to. Right now, there are only two boolean settings listed here: `save_settings_on_leave`, which defaults to False, and `run_welcome_message`, which defaults to True.
+This command allows you to set the general settings for your server, which takes the setting you want to set, and the value you want to set it to, and is only available to the administrator of the server. Right now, there are only two boolean settings listed here: `save_settings_on_leave`, which defaults to False, and `run_welcome_message`, which defaults to True.
 
 `save_settings_on_leave` controls if the bot will safe the data on your server when it leaves it. By default, all settings and other data on your server gets deleted immediately after you kick it form the server, but, in case you wish it to retain its settings for when you can set this setting to true to make that happen.
 
@@ -47,5 +47,12 @@ This command is similar to `/serversettings`, but instead manages the settings o
 
 For the channels and buttons, it is of course possible to change their meaning completely. In effect, the bot offers you three buttons, and you are allowed to do whatever you want with them, the names are just suggestions.
 
- 
+The bot will respond to this command with an ephemeral confirmation message.
+
+Example:
+```
+/welcomesettings welcome_message hello there!
+/welcomesettings rules_link https://discord.com/channels/979520017215393852/979527791148146688
+/welcomesettings welcome_channel 979526564284874772
+```
 
