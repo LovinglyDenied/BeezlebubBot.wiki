@@ -5,7 +5,7 @@ Unlike all other things in the bot, configuring the role select does not require
 ### /role_channel
 This is the command that is used to configure the role-select channel.
 
-The bot will respond to this command with an ephemeral message containing a confirmation. 
+The bot will respond to this command with an ephemeral confirmation message.
 
 Example:
 ```
