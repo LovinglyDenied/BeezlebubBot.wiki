@@ -55,4 +55,11 @@ Example:
 
 ### /update_data
 
-This command will update the reference counter of all players, in the same way as the scheduler does at 2AM every time. This command is only available for bot administrators. 
+This command will update the reference counter of all players, in the same way as the scheduler does at 2AM every time. To be able to use this command, you need to be a server administrator, and your account needs to be listed as a bot administrator, which is the case if you're either me (Janice) or if another administrator makes you one.
+
+The bot will respond with a confirmation message.
+
+Example:
+```
+/update_data
+```
