@@ -5,6 +5,8 @@ Once the player is no longer on any server that has the bot on it, all their dat
 
 To implement this, all players have a reference counter that is updated to keep track of the amount of servers with the bot they're on. additionally, they have a last active time, that is updated by every slash command that they use. (except for the ones in this cog, to prevent undefined behaviour).
 
+To update the reference counter 
+
 The commands in this cog are the following:
 
 ### /register
@@ -13,4 +15,33 @@ This commands registers the user, if this was not done already.
 
 The bot will respond to this command with an ephemeral message that is either a confirmation, in case the user was not registered jet, or a notion that the player was already registered.
 
-Examples:
+Example:
+```
+/register
+```
+
+### /unregister
+
+This command unregisters the user, if they are registered.
+
+The bot will respond to this command with an ephemeral message that is either a confirmation, in case the user was registered, or a notion that the player was not registered.
+
+Example:
+```
+/unregister
+```
+
+### /update
+
+This command updates the user's last active. All slash commands in other cogs already have this functionality, this command is there for redundancy. 
+
+The bot will respond to this command with an ephemeral message.
+
+Example:
+```
+/update
+```
+
+### /get_data
+
+This command returns all the data that is stored for your user. 
