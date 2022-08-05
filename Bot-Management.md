@@ -6,4 +6,5 @@ the /cog command has thee subcommands, which each correspond the the action they
 Example:
 ```
 /cog reload player_management
+/cog unload all
 ```
