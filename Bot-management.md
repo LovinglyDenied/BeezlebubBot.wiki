@@ -23,8 +23,8 @@ These are the helper functions for the more complicated features. This will be t
 
 ### Main Bot
 
-This is the file that binds it all together. This file sets all main variables (like derelict time) to their required setting sets up logging, and instantiates the bot. To keep Ming, Py-chord and python itself happy, the imports to this file are a mess. Two variables are read from the environment, the discord login token for the bot and the link (which can include a token) to the MongoDB client. 
-The one thing of note for running the bot yourself, is that there are two lines of code that are commented out in main file:
+This is the file that binds it all together. This file sets all main variables (like derelict time) to their required setting sets up logging, and instantiates the bot. To keep Ming, Py-chord and python itself happy, the imports to this file are a mess. 
+Two variables are read from the environment, the discord login token for the bot and the link (which can include a token) to the MongoDB client. The one thing of note for running the bot yourself, is that there are two lines of code that are commented out in main file:
 ```
 # from dotenv import load_dotenv
 # load_dotenv()
