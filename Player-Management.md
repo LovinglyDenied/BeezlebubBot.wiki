@@ -44,4 +44,11 @@ Example:
 
 ### /get_data
 
-This command returns all the data that is stored for your user. 
+This command returns all the data that is stored for your user, including data from databases linked to your user, like your kink levels. Running this command might spoil the fun, which is why it is not listed in the normal introduction
+
+The bot will respond with the data.
+
+Example:
+```
+/get_data
+```
