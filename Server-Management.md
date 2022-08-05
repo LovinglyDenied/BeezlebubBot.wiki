@@ -4,7 +4,7 @@ The server management extension is of importance if you run a server you want to
 
 This command returns you all the settings and other data that the bot stores on your server. Realistically, all of these are settings. this command can be useful when configuring the bot.
 
-The bot will respond to this command with a message that contains all settings.
+The bot will respond to this command with an ephemeral message that contains all settings.
 
 Example:
 ```
@@ -19,4 +19,14 @@ This command allows you to set the general settings for your server, which takes
 
 `run_welcome_message` controls weather or not the bot will run the welcome message in the system channel. This default to true, but can be set to false in case this functionality is not wished.
 
-The bot returns with an ephemeral confirmation.
+The bot will respond to this command with an ephemeral confirmation message.
+
+Example:
+```
+/serversettings save_settings_on_leave true
+```
+
+### /welcomesettings
+This command is similar to `/serversettings`, but instead manages the settings of the welcome message. The settings that can be set are the following:
+
+`welcome_message`:  
