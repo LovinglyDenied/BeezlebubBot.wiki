@@ -6,7 +6,17 @@ This command returns you all the settings and other data that the bot stores on 
 
 The bot will respond to this command with a message that contains all settings.
 
-Example usage:
+Example:
 ```
 /get_settings
 ```
+
+### /serversettings
+
+This command allows you to set the general settings for your server, which takes the setting you want to set, and the value you want to set it to. Right now, there are only two boolean settings listed here: `save_settings_on_leave`, which defaults to False, and `run_welcome_message`, which defaults to True.
+
+`save_settings_on_leave` controls if the bot will safe the data on your server when it leaves it. By default, all settings and other data on your server gets deleted immediately after you kick it form the server, but, in case you wish it to retain its settings for when you can set this setting to true to make that happen.
+
+`run_welcome_message` controls weather or not the bot will run the welcome message in the system channel. This default to true, but can be set to false in case this functionality is not wished.
+
+The bot returns with an ephemeral confirmation.
