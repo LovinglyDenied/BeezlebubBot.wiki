@@ -1,5 +1,7 @@
 The server management extension is of importance if you run a server you want to add the bot to. It contains the commands you need to configure the bot for your server. (With the exception of the role select system, which is its own cog.) It could be split into two pars, one that creates the welcome messages when people join, and one that allows you to manage the general settings, and data collection. It contains one listener, for the welcome message, two listeners that get called when the bot leaves and joins the server, and four commands for management, all inside the `/server` command group.
 
+---
+
 ### /server dump
 
 This command returns you all the settings and other data that the bot stores on your server. Realistically, all of these are settings. this command can be useful when configuring the bot.
@@ -26,12 +28,12 @@ Example:
 /server settings save_settings_on_leave true
 ```
 
-### /server welcome
+## /server welcome
 This is a subcommand group that allows for management of the welcome message that is being sent, containing two commands that are split out because they take a different type of argument.
 
 For the buttons with channel links, it is of course possible to change their meaning completely. In effect, the bot offers you three buttons, and you are allowed to do whatever you want with them, the names are just suggestions.
 
-#### /server welcome channels
+### /server welcome channels
 This handles the channels that are used by the welcome message. The settings that can be set are the following:
 
 `main` The channel it should send the welcome message in. This defaults to the system channel (the channel discord also sends the welcome messages in)
@@ -50,7 +52,7 @@ Example:
 /server welcome channels main #welcome
 ```
 
-#### /server welcome channels
+### /server welcome channels
 This handles the text that is used by the welcome message. The settings that can be set are the following:
 
 `header` contains the header of the welcome message. This defaults to "Welcome to {server.name}".
