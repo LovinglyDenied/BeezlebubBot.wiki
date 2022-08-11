@@ -4,6 +4,7 @@ The bot has the following main components:
 - A library of models of high-level abstractions that deal with common error response messages automatically when instantiating these abstractions.
 - Several "cogs" - These are classes containing the commands and listeners that run in discord.
   - Every cog corresponds with one of the functionalities of the bot
+  - Usually, each cog contains only a single command group
   - The rest of this wiki talks about one cog per page
 - The main bot and other things that glue the project together.
 
