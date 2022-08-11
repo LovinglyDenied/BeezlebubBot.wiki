@@ -1,4 +1,4 @@
-The bot has four main components:
+The bot has the following main components:
 - A database to save settings, limits, tasks and other data
 - A library of generic helper functions and classes, to not crowd the cogs with logic.
 - A library of models of high-level abstractions that deal with common error response messages automatically when instantiating these abstractions.
