@@ -2,7 +2,7 @@ The server management extension is of importance if you run a server you want to
 
 ---
 
-### /server dump
+## /server dump
 
 This command returns you all the settings and other data that the bot stores on your server. Realistically, all of these are settings. this command can be useful when configuring the bot.
 
@@ -13,7 +13,7 @@ Example:
 /server dump
 ```
 
-### /server settings
+## /server settings
 
 This command allows you to set the general settings for your server, which takes the setting you want to set, and the value you want to set it to, and is only available to the administrator of the server. Right now, there are only two boolean settings listed here: `save_settings_on_leave`, which defaults to False, and `run_welcome_message`, which defaults to True.
 
