@@ -9,5 +9,5 @@ The bot will respond to this command with an ephemeral confirmation message.
 
 Example:
 ```
-/role_channel 999107304437854248
+/roles channel #role-select
 ```
