@@ -52,7 +52,7 @@ Example:
 /server welcome channels main #welcome
 ```
 
-### /server welcome channels
+### /server welcome text
 This handles the text that is used by the welcome message. The settings that can be set are the following:
 
 `header` contains the header of the welcome message. This defaults to "Welcome to {server.name}".
